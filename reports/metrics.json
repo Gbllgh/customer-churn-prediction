@@ -1,0 +1,52 @@
+{
+  "Logistic Regression": {
+    "cv_roc_auc_mean": 0.846,
+    "cv_roc_auc_std": 0.0124,
+    "test_roc_auc": 0.8415,
+    "test_recall@0.5": 0.7834,
+    "test_precision@0.5": 0.5043,
+    "test_f1@0.5": 0.6136
+  },
+  "Random Forest": {
+    "cv_roc_auc_mean": 0.8453,
+    "cv_roc_auc_std": 0.0088,
+    "test_roc_auc": 0.8413,
+    "test_recall@0.5": 0.7727,
+    "test_precision@0.5": 0.5322,
+    "test_f1@0.5": 0.6303
+  },
+  "Gradient Boosting": {
+    "cv_roc_auc_mean": 0.8337,
+    "cv_roc_auc_std": 0.0072,
+    "test_roc_auc": 0.8328,
+    "test_recall@0.5": 0.7353,
+    "test_precision@0.5": 0.535,
+    "test_f1@0.5": 0.6194
+  },
+  "_selected": {
+    "model": "Logistic Regression",
+    "threshold": 0.56,
+    "recall": 0.746,
+    "precision": 0.5284
+  },
+  "_insights": {
+    "churn_rate_overall": 0.265,
+    "churn_rate_by_contract": {
+      "Month-to-month": 0.427,
+      "One year": 0.113,
+      "Two year": 0.028
+    },
+    "top_drivers": {
+      "tenure": 0.1556,
+      "InternetService": 0.0438,
+      "MonthlyCharges": 0.0381,
+      "Contract": 0.0376,
+      "TotalCharges": 0.0112,
+      "StreamingMovies": 0.0047,
+      "OnlineSecurity": 0.0042,
+      "StreamingTV": 0.004,
+      "TechSupport": 0.0039,
+      "PaymentMethod": 0.0034
+    }
+  }
+}
